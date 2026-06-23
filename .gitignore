@@ -1,3 +1,28 @@
 .shopify
 .env
-/node_modules
+node_modules/
+
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Shopify / framework cache
+.shopify/
+.react-router/
+.cursor/
+.vite/
+
+# Build output
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
